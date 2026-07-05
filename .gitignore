@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Database
+*.db
+instance/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Env vars
+.env
